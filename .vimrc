@@ -29,9 +29,9 @@ set ttyfast
 
 " Tabs {{{
 set history=1000
-set tabstop=4
+set tabstop=2
 set softtabstop=0
-set shiftwidth=4
+set shiftwidth=2
 set expandtab
 set smarttab
 " }}}
