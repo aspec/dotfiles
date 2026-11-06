@@ -1,7 +1,7 @@
 # Plugins
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-#source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+# source /opt/homebrew/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
 # Command completion
 autoload -Uz compinit
@@ -18,8 +18,8 @@ autoload -U colors
 colors
 
 # Prompt themes
-autoload -Uz promptinit
-promptinit
+# autoload -Uz promptinit
+# promptinit
 
 # Modify the prompt to contain git branch name
 git_prompt_info() {
