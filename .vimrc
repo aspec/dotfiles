@@ -68,7 +68,7 @@ set relativenumber
 set t_Co=256
 set novisualbell
 set noerrorbells
-set gfn=Inconsolata\ Nerd\ Font\ Mono\ 15
+set gfn=Inconsolata\ Nerd\ Font\ Mono\ 13
 " }}}
 
 " Colorscheme {{{
